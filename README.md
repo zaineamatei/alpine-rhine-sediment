@@ -9,6 +9,10 @@ Supervisors: Sophia Demmel, Prof. Peter Molnar
 All of the analysis is in a single notebook, [`RBE_Theme1_GroupA_analysis.ipynb`](RBE_Theme1_GroupA_analysis.ipynb).
 GitHub shows it with all of its outputs and figures, so you can read it without running anything.
 
+**One-page overview:** [Executive summary (PDF)](Executive_summary_GroupA.pdf)
+
+<a href="Executive_summary_GroupA.pdf"><img src="figures/executive_summary_preview.png" alt="Executive summary" width="420"></a>
+
 ---
 
 ## The question
