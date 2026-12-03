@@ -72,11 +72,6 @@ Haldenstein, Maienfeld, Domat/Ems and Chur are used for the travel times between
   marked in red in the figures and carry most of the uncertainty.
 - **Before 2014,** FOEN rates the turbidity as unreliable, so it is shown in grey.
 
-## Executive summary
-
-[`executive_summary/`](executive_summary) holds the one-page executive summary as LaTeX (`main.tex`,
-pdfLaTeX, e.g. on Overleaf) with its figures and page graphics.
-
 ## Running it yourself
 
 The raw data are **not** in this repository. They come from FOEN, the Canton of Graubünden and
