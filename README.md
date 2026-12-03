@@ -11,8 +11,6 @@ GitHub shows it with all of its outputs and figures, so you can read it without 
 
 **One-page overview:** [Executive summary (PDF)](Executive_summary_GroupA.pdf)
 
-<a href="Executive_summary_GroupA.pdf"><img src="figures/executive_summary_preview.png" alt="Executive summary" width="420"></a>
-
 ---
 
 ## The question
