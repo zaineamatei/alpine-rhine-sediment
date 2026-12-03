@@ -1,0 +1,15 @@
+# Jupyter's automatic backup copies of the notebook
+.ipynb_checkpoints/
+
+# intermediate files written by the notebook (rebuilt on every run)
+_cache/
+
+# raw data: not ours to redistribute, and far too large for GitHub (~2 GB)
+Discharge/
+Suspended_sediments/
+rain data/
+
+# system files
+.DS_Store
+Thumbs.db
+desktop.ini
